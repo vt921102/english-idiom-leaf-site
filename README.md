@@ -1,11 +1,12 @@
-# English Idioms: website
+# Idiom Leaf: website
 
-The website of the iOS app **English Idioms**, served by GitHub Pages from the `master` branch.
+The website of the iOS app **Idiom Leaf**, served by GitHub Pages from the `master` branch.
 
 ## URLs for App Store Connect
 
 | Field | URL or value |
 |---|---|
+| Name | Idiom Leaf: English Idioms |
 | Marketing URL | https://vt921102.github.io/english-idiom-site/ |
 | Support URL | https://vt921102.github.io/english-idiom-site/support.html |
 | Privacy Policy URL | https://vt921102.github.io/english-idiom-site/privacy.html |
