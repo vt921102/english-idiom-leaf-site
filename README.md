@@ -1,0 +1,40 @@
+# English Idioms: website
+
+The website of the iOS app **English Idioms**, served by GitHub Pages from the `master` branch.
+
+## URLs for App Store Connect
+
+| Field | URL or value |
+|---|---|
+| Marketing URL | https://vt921102.github.io/english-idiom-site/ |
+| Support URL | https://vt921102.github.io/english-idiom-site/support.html |
+| Privacy Policy URL | https://vt921102.github.io/english-idiom-site/privacy.html |
+| App Privacy | Data Not Collected. The app has no network code and no third-party SDKs |
+
+## Pages
+
+- `index.html`: what the app does, with screenshots
+- `support.html`: contact and common questions
+- `privacy.html`: privacy policy
+- `style.css`: styles for all pages, in the app's colors
+- `fonts/`: Poppins, with its license. Kept here so the site loads nothing from other companies
+
+Plain HTML and CSS. No build step, no scripts, no cookies.
+
+## Keep in step with the app
+
+- **Data:** if the app ever collects data, adds an account or goes online, update `privacy.html` and its date first.
+- **Review waits:** the home page lists 3, 7, 14, 30, 60 and 120 days, from `Model/ReviewSchedule.swift`.
+- **Settings:** `support.html` names buttons in Settings, such as "Save a copy" and "Meanings in".
+- **Screenshots:** `screens/` holds each screenshot at 393 and 786 pixels wide.
+
+## When the app is live
+
+Replace "Coming soon to the App Store" on the home page with Apple's badge and the store link, and add
+`<meta name="apple-itunes-app" content="app-id=...">` to every page.
+
+## Preview
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
