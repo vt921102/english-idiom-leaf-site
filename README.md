@@ -26,7 +26,7 @@ Plain HTML and CSS. No build step, no scripts, no cookies.
 
 - **Data:** if the app ever collects data, adds an account or goes online, update `privacy.html` and its date first.
 - **Review waits:** the home page lists 3, 7, 14, 30, 60 and 120 days, from `Model/ReviewSchedule.swift`.
-- **Settings:** `support.html` names buttons in Settings, such as "Save a copy" and "Meanings in".
+- **Settings:** `support.html` names buttons in Settings, such as "Save a copy", "App language" and "Meanings in".
 - **Screenshots:** `screens/` holds each screenshot at 393 and 786 pixels wide.
 
 ## When the app is live
