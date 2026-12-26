@@ -7,9 +7,9 @@ The website of the iOS app **Idiom Leaf**, served by GitHub Pages from the `mast
 | Field | URL or value |
 |---|---|
 | Name | Idiom Leaf: English Idioms |
-| Marketing URL | https://vt921102.github.io/english-idiom-site/ |
-| Support URL | https://vt921102.github.io/english-idiom-site/support.html |
-| Privacy Policy URL | https://vt921102.github.io/english-idiom-site/privacy.html |
+| Marketing URL | https://vt921102.github.io/english-idiom-leaf-site/ |
+| Support URL | https://vt921102.github.io/english-idiom-leaf-site/support.html |
+| Privacy Policy URL | https://vt921102.github.io/english-idiom-leaf-site/privacy.html |
 | App Privacy | Data Not Collected. The app has no network code and no third-party SDKs |
 
 ## Pages
