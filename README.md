@@ -18,7 +18,7 @@ The website of the iOS app **Idiom Leaf**, served by GitHub Pages from the `mast
 - `support.html`: contact and common questions
 - `privacy.html`: privacy policy
 - `style.css`: styles for all pages, in the app's colors
-- `fonts/`: Poppins, with its license. Kept here so the site loads nothing from other companies
+- No font files: the site uses the font of the visitor's own device, which is San Francisco on Apple devices, like the app. Never add San Francisco files here, because Apple's license forbids it
 
 Plain HTML and CSS. No build step, no scripts, no cookies.
 
