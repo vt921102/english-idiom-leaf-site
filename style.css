@@ -31,13 +31,15 @@ a:hover { color: var(--forest); }
 .home .masthead, .hero { background: var(--forest); }
 .home .brand, .home .masthead nav a { color: #fff; }
 .home .masthead nav a:hover { background: #1f4d3c; }
-.home .masthead :focus-visible { outline-color: var(--sun); }
+.home .masthead :focus-visible, .hero :focus-visible { outline-color: var(--sun); }
 .hero { padding: 48px 0 0; margin-bottom: 200px; }
 .hero h1 { color: #fff; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 64px; align-items: start; }
 .hero-grid > div { padding: 40px 0 72px; }
 .lead { color: var(--foam); font-size: 20px; max-width: 30em; margin-top: 20px; }
-.availability { color: var(--mist); margin-top: 28px; }
+.store { margin-top: 28px; }
+.store a { display: inline-block; border-radius: 9px; }
+.availability { color: var(--mist); margin-top: 14px; }
 .phone { width: 300px; border-radius: 42px; margin-bottom: -140px; box-shadow: 0 0 0 1px var(--line), 0 24px 48px rgba(18, 55, 42, .2); }
 
 main > .wrap { margin-block: 0 104px; }
